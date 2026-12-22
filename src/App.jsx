@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import { SpeedInsights } from '@vercel/speed-insights/react'
 import { ScrollTrigger } from './animations/gsapConfig.js'
 import PageLoader from './components/Loader/PageLoader.jsx'
 import Footer from './components/Footer/Footer.jsx'
@@ -38,6 +39,7 @@ function App() {
         />
       </main>
       <Footer onOpenContact={() => setIsMessageOpen(true)} />
+      <SpeedInsights />
     </div>
   )
 }
